@@ -1,0 +1,7 @@
+Project Title
+## AMF-MOT: Multi-Object Tracking Based on Motion-Appearance Feature Fusion for Object Vehicle Loss and Occlusion
+
+
+ABSTRACT:
+--------
+The rapid growth of surveillance and autonomous navigation systems has created a demand for accurate and efficient multiple object tracking (MOT). Existing approaches often face challenges such as occlusion handling, scale variation, and maintaining identity consistency across frames, which limit their reliability in real-world applications. To address these issues, this work proposes an Attention-aware Multi-scale Feature (AMF) based MOT framework that integrates attention mechanisms with multi-scale feature learning to improve object detection and tracking robustness. The system enhances localization accuracy and preserves object identities effectively, even in crowded or complex environments. The implementation focuses on achieving real-time performance without compromising tracking accuracy. Experimental evaluation demonstrates that the proposed approach outperforms traditional methods in terms of robustness, precision, and adaptability. The output is a sequence of video frames where objects are consistently detected and tracked across time, enabling reliable use in scenarios such as traffic monitoring, human activity recognition, and intelligent surveillance.
